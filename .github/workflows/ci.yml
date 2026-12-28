@@ -134,6 +134,6 @@ jobs:
           cache: true
 
       - name: Run Gosec
-        uses: securego/gosec@9e75c0576c9878035d4221392108d458abe10fc3 # v2.28.0
+        uses: securego/gosec@3e309094c05c469c5b2b2c6c07a8514f24a639f0 # v2.31.0
         with:
           args: -exclude=G104,G204,G304 -exclude-dir=test ./...
